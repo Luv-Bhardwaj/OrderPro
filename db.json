@@ -1,0 +1,105 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Lenovo ThinkPad L14",
+      "sku": "EL-THINK-L14",
+      "price": 999,
+      "stock": 15,
+      "category": "Electronics",
+      "createdAt": "2026-05-10T10:53:30.838Z"
+    },
+    {
+      "id": "prod-2",
+      "name": "Ergonomic Office Chair",
+      "sku": "FU-CHAIR-01",
+      "price": 249.99,
+      "stock": 4,
+      "category": "Furniture",
+      "createdAt": "2026-05-12T10:53:30.839Z"
+    },
+    {
+      "id": "prod-3",
+      "name": "MX Master 3S Mouse",
+      "sku": "AC-MX3S",
+      "price": 99,
+      "stock": 22,
+      "category": "Accessories",
+      "createdAt": "2026-05-13T10:53:30.839Z"
+    },
+    {
+      "id": "prod-4",
+      "name": "USB-C Hub Pro 8-in-1",
+      "sku": "AC-HUB-PRO",
+      "price": 49.5,
+      "stock": 2,
+      "category": "Accessories",
+      "createdAt": "2026-05-15T10:53:30.839Z"
+    },
+    {
+      "id": "prod-5",
+      "name": "UltraWide 34\" Monitor",
+      "sku": "EL-WIDE-34",
+      "price": 449.99,
+      "stock": 8,
+      "category": "Electronics",
+      "createdAt": "2026-05-17T10:53:30.839Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1",
+      "customerName": "Jane Doe",
+      "customerEmail": "jane.doe@example.com",
+      "items": [
+        {
+          "productId": "prod-1",
+          "productName": "Lenovo ThinkPad L14",
+          "price": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "prod-3",
+          "productName": "MX Master 3S Mouse",
+          "price": 99,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 1098,
+      "status": "Completed",
+      "createdAt": "2026-05-16T10:53:30.839Z"
+    },
+    {
+      "id": "ord-2",
+      "customerName": "Alex Mercer",
+      "customerEmail": "alex@cognitivedesigns.co",
+      "items": [
+        {
+          "productId": "prod-2",
+          "productName": "Ergonomic Office Chair",
+          "price": 249.99,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 499.98,
+      "status": "Processing",
+      "createdAt": "2026-05-19T10:53:30.839Z"
+    },
+    {
+      "id": "ord-3",
+      "customerName": "Sarah Connor",
+      "customerEmail": "sarahc@cyberdyne.org",
+      "items": [
+        {
+          "productId": "prod-4",
+          "productName": "USB-C Hub Pro 8-in-1",
+          "price": 49.5,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 49.5,
+      "status": "Pending",
+      "createdAt": "2026-05-20T10:53:30.839Z"
+    }
+  ]
+}
